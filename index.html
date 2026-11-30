@@ -857,6 +857,19 @@ table th,table td{padding:9px 12px}
   .content{padding:12px 10px 24px}
   .diag svg{min-width:540px}
 }
+
+/* === Video tutorial embeds (YouTube playlist) === */
+.vidbox{background:#172A3A;border:1px solid rgba(66,217,245,.28);border-radius:14px;padding:14px;margin:20px 0}
+.vidhead{font-weight:800;color:#EAF6F7;font-size:.98rem;display:flex;align-items:center;gap:8px;line-height:1.5}
+.vidhead svg{width:18px;height:18px;flex:0 0 auto}
+.vidwrap{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000;margin-top:12px}
+.vidwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vidcap{font-size:.82rem;color:#9FBEC9;margin-top:6px}
+
+.vidcard{display:block;position:relative;margin-top:12px;border-radius:10px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.vidcard img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.vidcard .vidplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(255,0,51,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.vidcard:hover .vidplay{background:#ff0033;transform:translate(-50%,-50%) scale(1.07)}
 </style>
 </head>
 <body>
@@ -3225,6 +3238,7 @@ MODULES.push({
      {ar:'خريطة المخططات الأربعة في هذه الوحدة ومتى تستخدم كلًا منها', en:'Map the four diagrams of this module and when to use each'}
    ],
    body:[
+    {t:'video', title:{ar:'شاهد: مقدمة مخططات تحليل النظم',en:'Watch: Introduction to Systems Analysis Diagrams'}, vids:[{id:'NvwCVpeJfYg', t:'Introduction to Systems Analysis Diagrams — مقدمة مخططات تحليل النظم وأنواعها وأهميتها'}]},
     {t:'term', en:'Diagram', ar:'المخطط',
      def_ar:'رسم قياسي يمثّل النظام أو جزءًا منه برموز متفق عليها عالميًا، بحيث يفهمه أي مهندس في أي بلد دون شرح إضافي. المخطط ليس "رسمة جميلة" — إنه لغة دقيقة: كل شكل له معنى واحد ثابت، وكل خط له قاعدة.',
      def_en:'A standardized drawing that models a system with agreed symbols, so any engineer anywhere reads it the same way. Every shape has exactly one meaning; every line follows a rule.',
@@ -3282,6 +3296,7 @@ MODULES.push({
      {ar:'استخراج الفاعلين وحالات الاستخدام من نص سيناريو', en:'Extract actors and use cases from a scenario text'}
    ],
    body:[
+    {t:'video', title:{ar:'شاهد شرح Use Case بالفيديو',en:'Watch the Use Case video tutorials'}, vids:[{id:'Azzajy59cOE', t:'UML Use Case Diagram — الشرح النظري'},{id:'4sq1J-RqbUg', t:'Practical Use Case Diagram — تطبيق عملي على نظام فندق'}]},
     {t:'term', en:'Use Case Diagram', ar:'مخطط حالات الاستخدام',
      def_ar:'مخطط UML سلوكي يعرض "من يستخدم النظام ولماذا": الفاعلون خارج حدود النظام، وحالات الاستخدام (الوظائف) داخلها، وخطوط تربط كل فاعل بوظائفه. يجيب في نظرة واحدة: ما الذي يقدمه النظام، ولمن؟',
      def_en:'A UML behavioral diagram: actors outside the system boundary, use cases (functions) inside it, lines connecting each actor to their functions.',
@@ -3353,6 +3368,7 @@ MODULES.push({
      {ar:'كتابة شروط الحراسة [guard] على كل مسار خارج من قرار', en:'Write guard conditions on every branch leaving a decision'}
    ],
    body:[
+    {t:'video', title:{ar:'شاهد شرح Activity Diagram بالفيديو',en:'Watch the Activity Diagram video tutorials'}, vids:[{id:'p86jili7c40', t:'UML Activity Diagram — Part 1'},{id:'hB_OibCNbJI', t:'UML Activity Diagram — Part 2'}]},
     {t:'term', en:'Activity Diagram', ar:'مخطط النشاط',
      def_ar:'مخطط UML سلوكي يصوّر تدفق سير العمل خطوة بخطوة: من أين نبدأ، ما الإجراءات وترتيبها، أين نتفرع عند قرار، أين تسير خطوات بالتوازي، وأين ننتهي. هو الـ Flowchart لكن بقواعد UML القياسية.',
      def_en:'A UML behavioral diagram of workflow step by step: start, ordered actions, decision branches, parallel paths, and the end.',
@@ -3415,6 +3431,7 @@ MODULES.push({
      {ar:'استخدام إطار alt للمسارات البديلة بشروطها', en:'Use the alt fragment for alternative guarded paths'}
    ],
    body:[
+    {t:'video', title:{ar:'شاهد شرح Sequence Diagram بالفيديو',en:'Watch the Sequence Diagram video tutorials'}, vids:[{id:'f2nWRVEeaNk', t:'UML Sequence Diagram — الشرح النظري'},{id:'SQuc-VLjec4', t:'Practical Sequence Diagram — تطبيق عملي على نظام فندق'}]},
     {t:'term', en:'Sequence Diagram', ar:'مخطط التسلسل',
      def_ar:'مخطط UML سلوكي يعرض تفاعل الأجزاء عبر الزمن: كل مشارك له خط حياة عمودي، والرسائل بينهم أسهم أفقية تُقرأ من الأعلى إلى الأسفل بترتيب حدوثها. يجيب: من يطلب من من؟ وبأي ترتيب؟ وماذا يرجع؟',
      def_en:'A UML behavioral diagram of interaction over time: each participant has a vertical lifeline; messages are horizontal arrows read top-to-bottom in time order.',
@@ -3476,6 +3493,7 @@ MODULES.push({
      {ar:'كتابة الكميات Multiplicity الصحيحة على طرفي أي علاقة', en:'Write correct multiplicities on both ends of a relationship'}
    ],
    body:[
+    {t:'video', title:{ar:'شاهد شرح Class Diagram بالفيديو',en:'Watch the Class Diagram video tutorials'}, vids:[{id:'Qz-Xh8h9Qfo', t:'UML Class Diagram — الشرح النظري'},{id:'0v8_ZsOffbA', t:'Practical Class Diagram — تطبيق عملي على نظام فندق'}]},
     {t:'term', en:'Class Diagram', ar:'مخطط الفئات',
      def_ar:'مخطط UML هيكلي (ليس سلوكيًا) يصف بنية النظام الثابتة: الفئات (أنواع الكائنات)، خصائصها وعملياتها، والعلاقات بينها. هو جسر مباشر بين التحليل والبرمجة الكائنية وقاعدة البيانات.',
      def_en:'A structural UML diagram of the static architecture: classes with attributes and operations, and the relationships between them. A direct bridge to OOP code and the database.',
@@ -3710,6 +3728,7 @@ MODULES.push({
      {ar:'فحص التوازن Balancing بين المستويات واكتشاف التدفقات غير المشروعة', en:'Check balancing between levels and spot illegal flows'}
    ],
    body:[
+    {t:'video', title:{ar:'شاهد شرح DFD بالفيديو',en:'Watch the DFD video tutorials'}, vids:[{id:'d1VtnvxSs2U', t:'DFD Diagram — الشرح النظري'},{id:'ez2gHazv2S4', t:'Practical Data Flow Diagram (DFD) — تطبيق عملي على نظام فندق'}]},
     {t:'term', en:'Data Flow Diagram', ar:'مخطط تدفق البيانات',
      def_ar:'مخطط يعرض كيف تتحرك البيانات داخل النظام: من أين تأتي (كيانات خارجية)، ما العمليات التي تحوّلها (دوائر مرقمة)، أين تُخزَّن (مخازن)، وبأي أسماء تنتقل (أسهم معنونة). لا يرسم شاشات ولا ترتيبًا زمنيًا — يرسم الحركة فقط.',
      def_en:'A diagram of data movement: where data comes from (external entities), which processes transform it (numbered circles), where it is stored (data stores), and the named flows (labeled arrows) between them.',
@@ -4360,6 +4379,14 @@ function renderSection(s,idx){
     case 'terms': return `<div class="terms-grid">${s.items.map(it=>`<div class="term-chip"><b>${esc(it.en)}</b> <span class="ar">${esc(it.ar)}</span><div class="d">${esc(it.d_ar)} <span class="endef en" dir="ltr">${esc(it.d_en||'')}</span></div></div>`).join('')}</div>`;
     case 'steps': return `<div class="steps">${s.items.map(it=>`<div class="step"><div><div class="tt">${biIn(it.t)}</div><div class="dd">${biBlk(it.d)}</div></div></div>`).join('')}</div>`;
     case 'code': return `<div class="codeblock">${esc(s.text)}</div>`;
+    case 'video': {
+      const vids=s.vids||[];
+      const noOrigin=(location.protocol==='file:'||location.origin==='null'||!location.origin);
+      const note=noOrigin?`<div class="vidcap">${biIn({ar:'التشغيل داخل الصفحة يعمل في النسخة المنشورة أونلاين — اضغط أي بطاقة للمشاهدة على YouTube',en:'In-page playback works in the published online version — tap any card to watch on YouTube'})}</div>`:'';
+      return `<div class="vidbox"><div class="vidhead">${IC.play} ${biIn(s.title||{ar:'شاهد الشرح بالفيديو',en:'Watch the video tutorial'})}</div>${vids.map(v=> noOrigin
+        ? `<a class="vidcard" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy"><span class="vidplay">&#9654;</span></a>${v.t?`<div class="vidcap">${esc(v.t)}</div>`:''}`
+        : `<div class="vidwrap"><iframe src="https://www.youtube.com/embed/${v.id}" title="${esc(v.t||'Video tutorial')}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>${v.t?`<div class="vidcap">${esc(v.t)}</div>`:''}`).join('')}${note}</div>`;
+    }
     case 'explorer': return renderExplorer();
     case 'widget': return renderWidget(s.w);
     default: return '';
